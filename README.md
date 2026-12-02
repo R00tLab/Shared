@@ -1,7 +1,7 @@
 # R00tLab — Dépôt Partagé (`Shared`)
 
 Bienvenue dans l'espace partagé du projet **R00tLab** : **Cyber War Room — Laboratoire d'Analyses Médicales**.
-Ce dépôt sert de point d'ancrage commun entre la **Red Team**, la **Blue Team** et la **White Team / Game Master**, dans un environnement pédagogique isolé sur l'infrastructure de l'école (100 % fictif, sans exposition sur Internet).
+Ce dépôt sert de point d'ancrage commun entre la **Red Team**, la **Blue Team**.
 
 ---
 
