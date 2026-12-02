@@ -7,7 +7,7 @@ Ce dépôt sert de point d'ancrage commun entre la **Red Team**, la **Blue Team*
 
 ## Liens et outils du projet
 
-- **Suivi de projet & tickets (JIRA) :** `[À compléter — Insérer l'URL de votre espace JIRA R00tLab]`
+- **Suivi de projet & tickets (JIRA) :** `[(https://r00tlab.atlassian.net/jira/software/projects/KAN/boards/1?filter=&groupBy=none)]`
 - **Organisation GitHub :**
   - `RooLab-BlueTeam` *(accès restreint Blue Team & encadrant)* : portail médical, BDD, Docker/VM, SIEM, playbooks, correctifs.
   - `R00tLab-RedTeam` *(accès restreint Red Team & encadrant)* : faux portail des impôts (*quishing*), courrier QR code, scripts d'audit/exfiltration, rapport d'intrusion.
@@ -32,19 +32,19 @@ Ce dépôt sert de point d'ancrage commun entre la **Red Team**, la **Blue Team*
         |-- (2) Réutilisation mot de passe -> Compte employé restreint (Secrétaire)
         v
   +-------------------------------------------------------------------------------+
-  | Périmètre Cible — Laboratoire d'Analyses Médicales (VM / Docker Compose)    |
+  | Périmètre Cible — Laboratoire d'Analyses Médicales (VM / Docker Compose)      |
   |                                                                               |
-  |   [ Reverse Proxy / WAF (ModSecurity en réaction) ]                            |
+  |   [ Reverse Proxy / WAF (ModSecurity en réaction) ]                           |
   |          |                                                                    |
   |          v                                                                    |
-  |   [ Portail Web Médical ]  <--- (3) Trafic normal simulé (bruit de fond)     |
+  |   [ Portail Web Médical ]  <--- (3) Trafic normal simulé (bruit de fond)      |
   |     - Espace Public                                                           |
   |     - Espace Patient (consultation / bilans PDF)                              |
   |     - Back-office Employé (RBAC : Secrétaire / Technicien-Biologiste / Admin) |
   |          |                                                                    |
   |          v                                                                    |
   |   [ Base de Données Relationnelle ]  (Isolée : accès restreint au serveur web)|
-  |     - utilisateurs | patients (fictifs) | analyses | journaux_acces          |
+  |     - utilisateurs | patients (fictifs) | analyses | journaux_acces           |
   |                                                                               |
-  |   [ Supervision & Logs ] ---> Collecte centralisée / SIEM (Wazuh, Loki, etc.)|
+  |   [ Supervision & Logs ] ---> Collecte centralisée / SIEM (Wazuh)             |
   +-------------------------------------------------------------------------------+
